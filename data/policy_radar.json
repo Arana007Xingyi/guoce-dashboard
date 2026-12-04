@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T00:30:31.545350+08:00",
-  "source_updated_at": "2026-12-02T21:27:30.575761+00:00",
+  "updated_at": "2026-12-04T16:59:23.080463+08:00",
+  "source_updated_at": "2026-12-04T00:59:49.121632+00:00",
   "finance_sources": [
     {
       "source": "央行",
@@ -27,33 +27,23 @@
     },
     {
       "source": "证监会",
-      "links": 15,
+      "links": 17,
       "attempted": 10,
       "dated": 10,
       "matches": 0,
       "errors": 0,
       "status": "parsed",
-      "endpoint": "https://www.csrc.gov.cn/",
+      "endpoint": "https://www.csrc.gov.cn/csrc/xwfb/index.shtml",
       "attempts": [
         {
           "source": "证监会",
-          "links": 0,
-          "attempted": 0,
-          "dated": 0,
-          "matches": 0,
-          "errors": 1,
-          "status": "error",
-          "endpoint": "https://www.csrc.gov.cn/csrc/xwfb/index.shtml"
-        },
-        {
-          "source": "证监会",
-          "links": 15,
+          "links": 17,
           "attempted": 10,
           "dated": 10,
           "matches": 0,
           "errors": 0,
           "status": "parsed",
-          "endpoint": "https://www.csrc.gov.cn/"
+          "endpoint": "https://www.csrc.gov.cn/csrc/xwfb/index.shtml"
         }
       ],
       "channel": "news"
@@ -126,7 +116,7 @@
     },
     {
       "source": "中国政府网",
-      "links": 32,
+      "links": 31,
       "attempted": 1,
       "dated": 0,
       "matches": 0,
@@ -156,7 +146,7 @@
         },
         {
           "source": "中国政府网",
-          "links": 32,
+          "links": 31,
           "attempted": 1,
           "dated": 0,
           "matches": 0,
@@ -169,7 +159,7 @@
     },
     {
       "source": "新华社",
-      "links": 182,
+      "links": 180,
       "attempted": 1,
       "dated": 1,
       "matches": 0,
@@ -189,7 +179,7 @@
         },
         {
           "source": "新华社",
-          "links": 182,
+          "links": 180,
           "attempted": 1,
           "dated": 1,
           "matches": 0,
@@ -325,10 +315,6 @@
     {
       "source": "工业和信息化部·政策通知",
       "error": "未识别到符合条件且带日期的政策"
-    },
-    {
-      "source": "证监会",
-      "error": "HTTPSConnectionPool(host='www.csrc.gov.cn', port=443): Max retries exceeded with url: /csrc/xwfb/index.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(hos"
     },
     {
       "source": "金融监管总局",
