@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-04T16:59:23.080463+08:00",
+  "updated_at": "2026-12-05T01:52:46.371462+08:00",
   "source_updated_at": "2026-12-04T00:59:49.121632+00:00",
   "finance_sources": [
     {
       "source": "央行",
-      "links": 87,
-      "attempted": 9,
-      "dated": 9,
+      "links": 86,
+      "attempted": 10,
+      "dated": 10,
       "matches": 0,
       "errors": 0,
       "status": "parsed",
@@ -14,9 +14,9 @@
       "attempts": [
         {
           "source": "央行",
-          "links": 87,
-          "attempted": 9,
-          "dated": 9,
+          "links": 86,
+          "attempted": 10,
+          "dated": 10,
           "matches": 0,
           "errors": 0,
           "status": "parsed",
@@ -27,7 +27,7 @@
     },
     {
       "source": "证监会",
-      "links": 17,
+      "links": 18,
       "attempted": 10,
       "dated": 10,
       "matches": 0,
@@ -37,7 +37,7 @@
       "attempts": [
         {
           "source": "证监会",
-          "links": 17,
+          "links": 18,
           "attempted": 10,
           "dated": 10,
           "matches": 0,
@@ -117,11 +117,11 @@
     {
       "source": "中国政府网",
       "links": 31,
-      "attempted": 1,
+      "attempted": 0,
       "dated": 0,
       "matches": 0,
-      "errors": 1,
-      "status": "error",
+      "errors": 0,
+      "status": "unverified",
       "endpoint": "https://www.gov.cn/",
       "attempts": [
         {
@@ -147,11 +147,11 @@
         {
           "source": "中国政府网",
           "links": 31,
-          "attempted": 1,
+          "attempted": 0,
           "dated": 0,
           "matches": 0,
-          "errors": 1,
-          "status": "error",
+          "errors": 0,
+          "status": "unverified",
           "endpoint": "https://www.gov.cn/"
         }
       ],
@@ -159,7 +159,7 @@
     },
     {
       "source": "新华社",
-      "links": 180,
+      "links": 184,
       "attempted": 1,
       "dated": 1,
       "matches": 0,
@@ -179,7 +179,7 @@
         },
         {
           "source": "新华社",
-          "links": 180,
+          "links": 184,
           "attempted": 1,
           "dated": 1,
           "matches": 0,
@@ -331,10 +331,6 @@
     {
       "source": "中央汇金",
       "error": "405 Client Error: Not Allowed for url: https://www.china-inv.cn/"
-    },
-    {
-      "source": "中国政府网",
-      "error": "未识别有效链接或完整发布日期"
     },
     {
       "source": "中国政府网",
