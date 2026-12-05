@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T08:50:56.244215+08:00",
-  "source_updated_at": "2026-12-04T00:59:49.121632+00:00",
+  "updated_at": "2026-12-05T16:32:03.779047+08:00",
+  "source_updated_at": "2026-12-05T07:35:13.740466+00:00",
   "finance_sources": [
     {
       "source": "央行",
@@ -159,7 +159,7 @@
     },
     {
       "source": "新华社",
-      "links": 185,
+      "links": 188,
       "attempted": 1,
       "dated": 1,
       "matches": 0,
@@ -179,7 +179,7 @@
         },
         {
           "source": "新华社",
-          "links": 185,
+          "links": 188,
           "attempted": 1,
           "dated": 1,
           "matches": 0,
