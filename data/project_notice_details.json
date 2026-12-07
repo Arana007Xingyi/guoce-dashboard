@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T07:22:42.552095+00:00",
+  "updated_at": "2026-12-07T07:57:09.631217+00:00",
   "methodology": "仅提取官方网页文号、资金用途短语及官方附件链接。未阅读附件明细，不自动填项目金额或认定拨款支付。若提取失败，显式展示未核验。",
   "items": [
     {
@@ -957,11 +957,24 @@
       "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261204_1410426.html",
       "checked_at": "2026-12-05T07:35:26.300912+00:00",
       "status": "extracted"
+    },
+    {
+      "document_number": null,
+      "purpose_excerpt": "432个项目",
+      "document_kind": "中央基建预算下达文件",
+      "mentions_attachments": false,
+      "attachments": [],
+      "source_url": "https://www.ndrc.gov.cn/xwdt/dt/dfdt/202612/t20261207_1410428.html",
+      "source_hash": "55b24cb879e4d802d88829213392905e12b07dba64a8bf88188075ce934db534",
+      "caution": "正文已提取文件元信息；并未验证附件中项目或具体金额，不代表资金实际拨付/支付或项目竣工。",
+      "url": "https://www.ndrc.gov.cn/xwdt/dt/dfdt/202612/t20261207_1410428.html",
+      "checked_at": "2026-12-07T07:57:09.631217+00:00",
+      "status": "extracted"
     }
   ],
   "last_run": {
-    "checked": 0,
-    "extracted": 0,
+    "checked": 1,
+    "extracted": 1,
     "failed": 0
   }
 }
