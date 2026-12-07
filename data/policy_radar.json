@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T10:50:40.143221+08:00",
-  "source_updated_at": "2026-12-06T07:22:27.264288+00:00",
+  "updated_at": "2026-12-07T20:12:45.116537+08:00",
+  "source_updated_at": "2026-12-07T07:56:56.041437+00:00",
   "finance_sources": [
     {
       "source": "央行",
@@ -116,7 +116,7 @@
     },
     {
       "source": "中国政府网",
-      "links": 31,
+      "links": 30,
       "attempted": 0,
       "dated": 0,
       "matches": 0,
@@ -127,11 +127,11 @@
         {
           "source": "中国政府网",
           "links": 19,
-          "attempted": 1,
+          "attempted": 0,
           "dated": 0,
           "matches": 0,
-          "errors": 1,
-          "status": "error",
+          "errors": 0,
+          "status": "unverified",
           "endpoint": "https://www.gov.cn/zhengce/"
         },
         {
@@ -146,7 +146,7 @@
         },
         {
           "source": "中国政府网",
-          "links": 31,
+          "links": 30,
           "attempted": 0,
           "dated": 0,
           "matches": 0,
@@ -159,7 +159,7 @@
     },
     {
       "source": "新华社",
-      "links": 188,
+      "links": 192,
       "attempted": 1,
       "dated": 1,
       "matches": 0,
@@ -179,7 +179,7 @@
         },
         {
           "source": "新华社",
-          "links": 188,
+          "links": 192,
           "attempted": 1,
           "dated": 1,
           "matches": 0,
@@ -331,10 +331,6 @@
     {
       "source": "中央汇金",
       "error": "405 Client Error: Not Allowed for url: https://www.china-inv.cn/"
-    },
-    {
-      "source": "中国政府网",
-      "error": "未识别有效链接或完整发布日期"
     },
     {
       "source": "中国政府网",
