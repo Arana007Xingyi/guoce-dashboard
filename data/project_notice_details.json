@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T07:57:09.631217+00:00",
+  "updated_at": "2026-12-08T10:52:36.818777+00:00",
   "methodology": "仅提取官方网页文号、资金用途短语及官方附件链接。未阅读附件明细，不自动填项目金额或认定拨款支付。若提取失败，显式展示未核验。",
   "items": [
     {
@@ -970,11 +970,106 @@
       "url": "https://www.ndrc.gov.cn/xwdt/dt/dfdt/202612/t20261207_1410428.html",
       "checked_at": "2026-12-07T07:57:09.631217+00:00",
       "status": "extracted"
+    },
+    {
+      "document_number": null,
+      "purpose_excerpt": "。 四、工程招标核准意见详见附件",
+      "document_kind": "中央基建预算下达文件",
+      "mentions_attachments": true,
+      "attachments": [
+        {
+          "title": "查询下载",
+          "url": "https://drc.gd.gov.cn/cxxz/index.html"
+        },
+        {
+          "title": "广东省工程招标核准意见表.pdf",
+          "url": "https://drc.gd.gov.cn/attachment/0/632/632120/4991355.pdf"
+        }
+      ],
+      "source_url": "https://drc.gd.gov.cn/xmgg/content/post_4991355.html",
+      "source_hash": "2597c9a8550b925fe992e90c673227ff27b42e211b763b707853f799513a6ff3",
+      "caution": "正文已提取文件元信息；并未验证附件中项目或具体金额，不代表资金实际拨付/支付或项目竣工。",
+      "url": "https://drc.gd.gov.cn/xmgg/content/post_4991355.html",
+      "checked_at": "2026-12-08T10:52:36.818777+00:00",
+      "status": "extracted"
+    },
+    {
+      "document_number": null,
+      "purpose_excerpt": null,
+      "document_kind": "重大项目或投资工作公告",
+      "mentions_attachments": true,
+      "attachments": [
+        {
+          "title": "查询下载",
+          "url": "https://drc.gd.gov.cn/cxxz/index.html"
+        },
+        {
+          "title": "广东省工程招标核准意见表.pdf",
+          "url": "https://drc.gd.gov.cn/attachment/0/631/631781/4989748.pdf"
+        }
+      ],
+      "source_url": "https://drc.gd.gov.cn/xmgg/content/post_4989748.html",
+      "source_hash": "301483cad08a21696ccd89386a3d5eb7895f5353ce956ccad5ea4abd7a12a881",
+      "caution": "正文已提取文件元信息；并未验证附件中项目或具体金额，不代表资金实际拨付/支付或项目竣工。",
+      "url": "https://drc.gd.gov.cn/xmgg/content/post_4989748.html",
+      "checked_at": "2026-12-08T10:52:36.818777+00:00",
+      "status": "extracted"
+    },
+    {
+      "document_number": null,
+      "purpose_excerpt": null,
+      "document_kind": "重大项目或投资工作公告",
+      "mentions_attachments": true,
+      "attachments": [
+        {
+          "title": "查询下载",
+          "url": "https://drc.gd.gov.cn/cxxz/index.html"
+        },
+        {
+          "title": "广东省工程招标核准意见表.pdf",
+          "url": "https://drc.gd.gov.cn/attachment/0/631/631780/4989743.pdf"
+        }
+      ],
+      "source_url": "https://drc.gd.gov.cn/xmgg/content/post_4989743.html",
+      "source_hash": "0272d04c393d83ffb85a66321fb30e81d25dd4cfa82a46fa7738d5e09aab5221",
+      "caution": "正文已提取文件元信息；并未验证附件中项目或具体金额，不代表资金实际拨付/支付或项目竣工。",
+      "url": "https://drc.gd.gov.cn/xmgg/content/post_4989743.html",
+      "checked_at": "2026-12-08T10:52:36.818777+00:00",
+      "status": "extracted"
+    },
+    {
+      "document_number": null,
+      "purpose_excerpt": null,
+      "document_kind": "重大项目或投资工作公告",
+      "mentions_attachments": true,
+      "attachments": [
+        {
+          "title": "查询下载",
+          "url": "https://drc.gd.gov.cn/cxxz/index.html"
+        },
+        {
+          "title": "广东省工程招标核准意见表.pdf",
+          "url": "https://drc.gd.gov.cn/attachment/0/631/631779/4989741.pdf"
+        }
+      ],
+      "source_url": "https://drc.gd.gov.cn/xmgg/content/post_4989741.html",
+      "source_hash": "e3507fff29017a5fbf48226b24df6e943f47fcf3c2beac8920984b5ded805d08",
+      "caution": "正文已提取文件元信息；并未验证附件中项目或具体金额，不代表资金实际拨付/支付或项目竣工。",
+      "url": "https://drc.gd.gov.cn/xmgg/content/post_4989741.html",
+      "checked_at": "2026-12-08T10:52:36.818777+00:00",
+      "status": "extracted"
+    },
+    {
+      "url": "https://drc.gd.gov.cn/hdjlpt/yjzj/answer/54600",
+      "checked_at": "2026-12-08T10:52:36.818777+00:00",
+      "status": "unavailable",
+      "error": "ValueError",
+      "caution": "未能提取网页正文，不能认为文件没有附件或没有资金"
     }
   ],
   "last_run": {
-    "checked": 1,
-    "extracted": 1,
-    "failed": 0
+    "checked": 5,
+    "extracted": 4,
+    "failed": 1
   }
 }
