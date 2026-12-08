@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T20:12:45.116537+08:00",
+  "updated_at": "2026-12-08T10:14:40.321839+08:00",
   "source_updated_at": "2026-12-07T07:56:56.041437+00:00",
   "finance_sources": [
     {
@@ -116,12 +116,12 @@
     },
     {
       "source": "中国政府网",
-      "links": 30,
-      "attempted": 0,
+      "links": 29,
+      "attempted": 1,
       "dated": 0,
       "matches": 0,
-      "errors": 0,
-      "status": "unverified",
+      "errors": 1,
+      "status": "error",
       "endpoint": "https://www.gov.cn/",
       "attempts": [
         {
@@ -146,12 +146,12 @@
         },
         {
           "source": "中国政府网",
-          "links": 30,
-          "attempted": 0,
+          "links": 29,
+          "attempted": 1,
           "dated": 0,
           "matches": 0,
-          "errors": 0,
-          "status": "unverified",
+          "errors": 1,
+          "status": "error",
           "endpoint": "https://www.gov.cn/"
         }
       ],
@@ -159,7 +159,7 @@
     },
     {
       "source": "新华社",
-      "links": 192,
+      "links": 187,
       "attempted": 1,
       "dated": 1,
       "matches": 0,
@@ -179,7 +179,7 @@
         },
         {
           "source": "新华社",
-          "links": 192,
+          "links": 187,
           "attempted": 1,
           "dated": 1,
           "matches": 0,
@@ -331,6 +331,10 @@
     {
       "source": "中央汇金",
       "error": "405 Client Error: Not Allowed for url: https://www.china-inv.cn/"
+    },
+    {
+      "source": "中国政府网",
+      "error": "未识别有效链接或完整发布日期"
     },
     {
       "source": "中国政府网",
