@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T11:09:35.051028+00:00",
+  "updated_at": "2026-12-10T14:21:51.016952+00:00",
   "methodology": "仅提取官方网页文号、资金用途短语及官方附件链接。未阅读附件明细，不自动填项目金额或认定拨款支付。若提取失败，显式展示未核验。",
   "items": [
     {
@@ -1077,6 +1077,28 @@
       "caution": "正文已提取文件元信息；并未验证附件中项目或具体金额，不代表资金实际拨付/支付或项目竣工。",
       "url": "https://fgw.sh.gov.cn/fgw-interaction-front/biz/projectApproval/info?id=601bc5492c7e49f0a0a8b157d9a68459",
       "checked_at": "2026-12-09T11:09:35.051028+00:00",
+      "status": "extracted"
+    },
+    {
+      "document_number": null,
+      "purpose_excerpt": "。 请按照批准的建设规模、内容和标准组织实施",
+      "document_kind": "重大项目或投资工作公告",
+      "mentions_attachments": true,
+      "attachments": [
+        {
+          "title": "查询下载",
+          "url": "https://drc.gd.gov.cn/cxxz/index.html"
+        },
+        {
+          "title": "附件：南方医科大学第三附属医院医疗设备更新项目初步设计概算核定表.xls",
+          "url": "https://drc.gd.gov.cn/attachment/0/632/632302/4991937.xls"
+        }
+      ],
+      "source_url": "https://drc.gd.gov.cn/xmgg/content/post_4991937.html",
+      "source_hash": "9ae5acdc7316370dc3e338cb831c6eaa3f5b1a9bbf4ad37af347017cddfb1659",
+      "caution": "正文已提取文件元信息；并未验证附件中项目或具体金额，不代表资金实际拨付/支付或项目竣工。",
+      "url": "https://drc.gd.gov.cn/xmgg/content/post_4991937.html",
+      "checked_at": "2026-12-10T14:21:51.016952+00:00",
       "status": "extracted"
     }
   ],
