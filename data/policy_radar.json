@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T09:47:28.312745+08:00",
-  "source_updated_at": "2026-12-09T11:09:17.458192+00:00",
+  "updated_at": "2026-12-11T00:00:08.915615+08:00",
+  "source_updated_at": "2026-12-10T14:21:18.726580+00:00",
   "finance_sources": [
     {
       "source": "央行",
-      "links": 87,
+      "links": 88,
       "attempted": 10,
       "dated": 10,
       "matches": 0,
@@ -14,7 +14,7 @@
       "attempts": [
         {
           "source": "央行",
-          "links": 87,
+          "links": 88,
           "attempted": 10,
           "dated": 10,
           "matches": 0,
@@ -159,9 +159,9 @@
     },
     {
       "source": "新华社",
-      "links": 196,
-      "attempted": 1,
-      "dated": 1,
+      "links": 193,
+      "attempted": 2,
+      "dated": 2,
       "matches": 0,
       "errors": 0,
       "status": "parsed",
@@ -179,9 +179,9 @@
         },
         {
           "source": "新华社",
-          "links": 196,
-          "attempted": 1,
-          "dated": 1,
+          "links": 193,
+          "attempted": 2,
+          "dated": 2,
           "matches": 0,
           "errors": 0,
           "status": "parsed",
