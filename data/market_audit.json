@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T14:58:15.877636+00:00",
+  "checked_at": "2026-12-12T14:45:12.340817+00:00",
   "methodology": "CSI历史行情peg字段为滚动市盈率相关数据；官方indicator.xls独立提供P/E1（总股本）、P/E2（计算用股本）。两套PE使用不同方法，数值不一致不能认定数据错误。本审计同时记录有效样本覆盖率、官方最近P/E1/P/E2、同日匹配情况。未独立认证peg具体TTM定义，历史分位仍标注探索性；成交额单位未认证，ETF不生成PE。不会修改历史行情。",
   "source": "https://www.csindex.com.cn/",
   "instruments": [
@@ -18,7 +18,7 @@
       "historical_percentile_exploratory": 54.0,
       "official_pe_ttm_verified": false,
       "turnover_unit_verified": false,
-      "pe_field_status": "distinct_valuation_methodologies",
+      "pe_field_status": "official_indicator_check_failed",
       "identified_field": null,
       "warnings": [
         "接口原字段 peg 的P/E统计口径需对照中证官方估值文件",
@@ -26,14 +26,7 @@
         "amount金额单位没有官方验证，禁止按元或亿元换算"
       ],
       "official_indicator_url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/indicator/000300indicator.xls",
-      "common_valid_dates": 20,
-      "pe1_match_count": 0,
-      "pe2_match_count": 0,
-      "latest_official_indicator_date": "2026-12-11",
-      "latest_official_pe1": 13.71,
-      "latest_official_pe2": 15.02,
-      "latest_official_pe_basis": "P/E1：总股本；P/E2：计算用股本",
-      "methodology_note": "CSI historical rolling PE field and official P/E1/P/E2 are separate valuation series. Cross-comparison is a semantic check, not an equality test of identical ratios."
+      "official_check_error": "ConnectionError"
     },
     {
       "id": "sse50",
@@ -49,7 +42,7 @@
       "historical_percentile_exploratory": 81.2,
       "official_pe_ttm_verified": false,
       "turnover_unit_verified": false,
-      "pe_field_status": "distinct_valuation_methodologies",
+      "pe_field_status": "official_indicator_check_failed",
       "identified_field": null,
       "warnings": [
         "接口原字段 peg 的P/E统计口径需对照中证官方估值文件",
@@ -57,14 +50,7 @@
         "amount金额单位没有官方验证，禁止按元或亿元换算"
       ],
       "official_indicator_url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/indicator/000016indicator.xls",
-      "common_valid_dates": 20,
-      "pe1_match_count": 0,
-      "pe2_match_count": 0,
-      "latest_official_indicator_date": "2026-12-11",
-      "latest_official_pe1": 12.17,
-      "latest_official_pe2": 13.72,
-      "latest_official_pe_basis": "P/E1：总股本；P/E2：计算用股本",
-      "methodology_note": "CSI historical rolling PE field and official P/E1/P/E2 are separate valuation series. Cross-comparison is a semantic check, not an equality test of identical ratios."
+      "official_check_error": "ConnectionError"
     },
     {
       "id": "csi500",
@@ -80,7 +66,7 @@
       "historical_percentile_exploratory": 64.6,
       "official_pe_ttm_verified": false,
       "turnover_unit_verified": false,
-      "pe_field_status": "distinct_valuation_methodologies",
+      "pe_field_status": "official_indicator_check_failed",
       "identified_field": null,
       "warnings": [
         "接口原字段 peg 的P/E统计口径需对照中证官方估值文件",
@@ -88,14 +74,7 @@
         "amount金额单位没有官方验证，禁止按元或亿元换算"
       ],
       "official_indicator_url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/indicator/000905indicator.xls",
-      "common_valid_dates": 20,
-      "pe1_match_count": 0,
-      "pe2_match_count": 0,
-      "latest_official_indicator_date": "2026-12-11",
-      "latest_official_pe1": 25.32,
-      "latest_official_pe2": 26.82,
-      "latest_official_pe_basis": "P/E1：总股本；P/E2：计算用股本",
-      "methodology_note": "CSI historical rolling PE field and official P/E1/P/E2 are separate valuation series. Cross-comparison is a semantic check, not an equality test of identical ratios."
+      "official_check_error": "ConnectionError"
     },
     {
       "id": "csi1000",
@@ -111,7 +90,7 @@
       "historical_percentile_exploratory": 44.7,
       "official_pe_ttm_verified": false,
       "turnover_unit_verified": false,
-      "pe_field_status": "distinct_valuation_methodologies",
+      "pe_field_status": "official_indicator_check_failed",
       "identified_field": null,
       "warnings": [
         "接口原字段 peg 的P/E统计口径需对照中证官方估值文件",
@@ -119,14 +98,7 @@
         "amount金额单位没有官方验证，禁止按元或亿元换算"
       ],
       "official_indicator_url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/indicator/000852indicator.xls",
-      "common_valid_dates": 20,
-      "pe1_match_count": 0,
-      "pe2_match_count": 0,
-      "latest_official_indicator_date": "2026-12-11",
-      "latest_official_pe1": 27.85,
-      "latest_official_pe2": 28.39,
-      "latest_official_pe_basis": "P/E1：总股本；P/E2：计算用股本",
-      "methodology_note": "CSI historical rolling PE field and official P/E1/P/E2 are separate valuation series. Cross-comparison is a semantic check, not an equality test of identical ratios."
+      "official_check_error": "ConnectionError"
     },
     {
       "id": "csi_all",
@@ -142,7 +114,7 @@
       "historical_percentile_exploratory": 49.4,
       "official_pe_ttm_verified": false,
       "turnover_unit_verified": false,
-      "pe_field_status": "distinct_valuation_methodologies",
+      "pe_field_status": "official_indicator_check_failed",
       "identified_field": null,
       "warnings": [
         "接口原字段 peg 的P/E统计口径需对照中证官方估值文件",
@@ -150,14 +122,7 @@
         "amount金额单位没有官方验证，禁止按元或亿元换算"
       ],
       "official_indicator_url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/indicator/000985indicator.xls",
-      "common_valid_dates": 20,
-      "pe1_match_count": 0,
-      "pe2_match_count": 0,
-      "latest_official_indicator_date": "2026-12-11",
-      "latest_official_pe1": 17.41,
-      "latest_official_pe2": 19.42,
-      "latest_official_pe_basis": "P/E1：总股本；P/E2：计算用股本",
-      "methodology_note": "CSI historical rolling PE field and official P/E1/P/E2 are separate valuation series. Cross-comparison is a semantic check, not an equality test of identical ratios."
+      "official_check_error": "ConnectionError"
     },
     {
       "id": "etf_300",
@@ -327,7 +292,7 @@
       "historical_percentile_exploratory": 75.2,
       "official_pe_ttm_verified": false,
       "turnover_unit_verified": false,
-      "pe_field_status": "distinct_valuation_methodologies",
+      "pe_field_status": "official_indicator_check_failed",
       "identified_field": null,
       "warnings": [
         "接口原字段 peg 的P/E统计口径需对照中证官方估值文件",
@@ -335,14 +300,7 @@
         "amount金额单位没有官方验证，禁止按元或亿元换算"
       ],
       "official_indicator_url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/indicator/931865indicator.xls",
-      "common_valid_dates": 20,
-      "pe1_match_count": 0,
-      "pe2_match_count": 0,
-      "latest_official_indicator_date": "2026-12-11",
-      "latest_official_pe1": 139.37,
-      "latest_official_pe2": 124.44,
-      "latest_official_pe_basis": "P/E1：总股本；P/E2：计算用股本",
-      "methodology_note": "CSI historical rolling PE field and official P/E1/P/E2 are separate valuation series. Cross-comparison is a semantic check, not an equality test of identical ratios."
+      "official_check_error": "ConnectionError"
     },
     {
       "id": "sector_robot",
@@ -358,7 +316,7 @@
       "historical_percentile_exploratory": 67.4,
       "official_pe_ttm_verified": false,
       "turnover_unit_verified": false,
-      "pe_field_status": "distinct_valuation_methodologies",
+      "pe_field_status": "official_indicator_check_failed",
       "identified_field": null,
       "warnings": [
         "接口原字段 peg 的P/E统计口径需对照中证官方估值文件",
@@ -366,14 +324,7 @@
         "amount金额单位没有官方验证，禁止按元或亿元换算"
       ],
       "official_indicator_url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/indicator/H30590indicator.xls",
-      "common_valid_dates": 20,
-      "pe1_match_count": 0,
-      "pe2_match_count": 0,
-      "latest_official_indicator_date": "2026-12-11",
-      "latest_official_pe1": 44.18,
-      "latest_official_pe2": 44.84,
-      "latest_official_pe_basis": "P/E1：总股本；P/E2：计算用股本",
-      "methodology_note": "CSI historical rolling PE field and official P/E1/P/E2 are separate valuation series. Cross-comparison is a semantic check, not an equality test of identical ratios."
+      "official_check_error": "ConnectionError"
     },
     {
       "id": "sector_nev",
@@ -389,7 +340,7 @@
       "historical_percentile_exploratory": 8.1,
       "official_pe_ttm_verified": false,
       "turnover_unit_verified": false,
-      "pe_field_status": "distinct_valuation_methodologies",
+      "pe_field_status": "official_indicator_check_failed",
       "identified_field": null,
       "warnings": [
         "接口原字段 peg 的P/E统计口径需对照中证官方估值文件",
@@ -397,14 +348,7 @@
         "amount金额单位没有官方验证，禁止按元或亿元换算"
       ],
       "official_indicator_url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/indicator/930997indicator.xls",
-      "common_valid_dates": 20,
-      "pe1_match_count": 0,
-      "pe2_match_count": 0,
-      "latest_official_indicator_date": "2026-12-11",
-      "latest_official_pe1": 19.42,
-      "latest_official_pe2": 24.14,
-      "latest_official_pe_basis": "P/E1：总股本；P/E2：计算用股本",
-      "methodology_note": "CSI historical rolling PE field and official P/E1/P/E2 are separate valuation series. Cross-comparison is a semantic check, not an equality test of identical ratios."
+      "official_check_error": "ConnectionError"
     },
     {
       "id": "sector_health",
@@ -420,7 +364,7 @@
       "historical_percentile_exploratory": 5.6,
       "official_pe_ttm_verified": false,
       "turnover_unit_verified": false,
-      "pe_field_status": "distinct_valuation_methodologies",
+      "pe_field_status": "official_indicator_check_failed",
       "identified_field": null,
       "warnings": [
         "接口原字段 peg 的P/E统计口径需对照中证官方估值文件",
@@ -428,14 +372,7 @@
         "amount金额单位没有官方验证，禁止按元或亿元换算"
       ],
       "official_indicator_url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/indicator/000933indicator.xls",
-      "common_valid_dates": 20,
-      "pe1_match_count": 0,
-      "pe2_match_count": 0,
-      "latest_official_indicator_date": "2026-12-11",
-      "latest_official_pe1": 23.52,
-      "latest_official_pe2": 24.58,
-      "latest_official_pe_basis": "P/E1：总股本；P/E2：计算用股本",
-      "methodology_note": "CSI historical rolling PE field and official P/E1/P/E2 are separate valuation series. Cross-comparison is a semantic check, not an equality test of identical ratios."
+      "official_check_error": "ConnectionError"
     }
   ]
 }
