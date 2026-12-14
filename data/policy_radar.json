@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-14T05:59:01.778773+08:00",
+  "updated_at": "2026-12-14T17:56:52.516862+08:00",
   "source_updated_at": "2026-12-13T13:16:37.443694+00:00",
   "finance_sources": [
     {
       "source": "央行",
       "links": 88,
-      "attempted": 9,
-      "dated": 9,
+      "attempted": 8,
+      "dated": 8,
       "matches": 0,
       "errors": 0,
       "status": "parsed",
@@ -15,8 +15,8 @@
         {
           "source": "央行",
           "links": 88,
-          "attempted": 9,
-          "dated": 9,
+          "attempted": 8,
+          "dated": 8,
           "matches": 0,
           "errors": 0,
           "status": "parsed",
@@ -27,7 +27,7 @@
     },
     {
       "source": "证监会",
-      "links": 20,
+      "links": 21,
       "attempted": 10,
       "dated": 10,
       "matches": 0,
@@ -37,7 +37,7 @@
       "attempts": [
         {
           "source": "证监会",
-          "links": 20,
+          "links": 21,
           "attempted": 10,
           "dated": 10,
           "matches": 0,
@@ -116,7 +116,7 @@
     },
     {
       "source": "中国政府网",
-      "links": 29,
+      "links": 32,
       "attempted": 0,
       "dated": 0,
       "matches": 0,
@@ -146,7 +146,7 @@
         },
         {
           "source": "中国政府网",
-          "links": 29,
+          "links": 32,
           "attempted": 0,
           "dated": 0,
           "matches": 0,
