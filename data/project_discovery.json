@@ -1,73 +1,104 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T13:56:13.085492+00:00",
+  "updated_at": "2026-12-15T19:28:45.388318+00:00",
   "methodology": "官方列表页标题级候选；未自动核验项目实际进度、资金金额或拨付。来源仅覆盖当前指定页面，不代表全量官方项目。",
   "sources": [
     {
       "source_id": "mof_construction",
       "name": "财政部·中央基建投资预算",
-      "status": "ok",
-      "found": 10,
-      "checked_at": "2026-12-14T13:55:42.764911+00:00"
+      "status": "failed",
+      "error": "HTTPError",
+      "found": 0,
+      "checked_at": "2026-12-15T19:28:36.568443+00:00"
     },
     {
       "source_id": "ndrc_notices",
       "name": "国家发改委·通知公告",
       "status": "no_matching_articles",
       "found": 0,
-      "checked_at": "2026-12-14T13:55:43.249562+00:00"
+      "checked_at": "2026-12-15T19:28:36.978633+00:00"
     },
     {
       "source_id": "shanghai_projects",
       "name": "上海市发改委·重大工程清单",
       "status": "ok",
       "found": 2,
-      "checked_at": "2026-12-14T13:55:44.571946+00:00"
+      "checked_at": "2026-12-15T19:28:38.303552+00:00"
     },
     {
       "source_id": "jiangsu_fgw",
       "name": "江苏省发改委·官方信息",
       "status": "no_matching_articles",
       "found": 0,
-      "checked_at": "2026-12-14T13:55:48.359679+00:00"
+      "checked_at": "2026-12-15T19:28:40.004551+00:00"
     },
     {
       "source_id": "guangdong_fgw",
       "name": "广东省发改委·官方信息",
       "status": "ok",
-      "found": 7,
-      "checked_at": "2026-12-14T13:55:50.673271+00:00"
+      "found": 8,
+      "checked_at": "2026-12-15T19:28:42.197437+00:00"
     },
     {
       "source_id": "mof_construction_archive",
       "name": "财政部·中央基建预算历史公告",
       "status": "ok",
       "found": 10,
-      "checked_at": "2026-12-14T13:55:56.383956+00:00"
+      "checked_at": "2026-12-15T19:28:43.784329+00:00"
     },
     {
       "source_id": "ndrc_progress_news",
       "name": "国家发改委·项目建设进展",
       "status": "ok",
       "found": 2,
-      "checked_at": "2026-12-14T13:55:56.641652+00:00"
+      "checked_at": "2026-12-15T19:28:44.045851+00:00"
     },
     {
       "source_id": "ndrc_local_progress",
       "name": "国家发改委·地方投资进展",
       "status": "ok",
       "found": 5,
-      "checked_at": "2026-12-14T13:55:56.899521+00:00"
+      "checked_at": "2026-12-15T19:28:44.574737+00:00"
     },
     {
       "source_id": "shanghai_approvals",
       "name": "上海市发改委·项目行政许可",
       "status": "ok",
       "found": 1,
-      "checked_at": "2026-12-14T13:56:12.835288+00:00"
+      "checked_at": "2026-12-15T19:28:45.138123+00:00"
     }
   ],
   "items": [
+    {
+      "id": "944e4bb8f85beb277749",
+      "url": "https://drc.gd.gov.cn/xmgg/content/post_4994073.html",
+      "title": "关于世界银行贷款广东省农产品质量安全提升（示范）项目（工程建设部分）初步设计概算的批复",
+      "published_at": "2026-12-10",
+      "source_id": "guangdong_fgw",
+      "source": "广东省发改委·官方信息",
+      "region": "广东",
+      "agency": "广东省发展改革委",
+      "category": "province",
+      "review_status": "unverified_candidate",
+      "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
+      "first_seen_at": "2026-12-15T19:28:34.573866+00:00",
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
+    },
+    {
+      "id": "de8b938788bdf36d80bd",
+      "url": "https://drc.gd.gov.cn/xmgg/content/post_4994058.html",
+      "title": "关于市场监管检验检测仪器设备更新项目（重点工业产品监管领域）项目初步设计概算的批复",
+      "published_at": "2026-12-10",
+      "source_id": "guangdong_fgw",
+      "source": "广东省发改委·官方信息",
+      "region": "广东",
+      "agency": "广东省发展改革委",
+      "category": "province",
+      "review_status": "unverified_candidate",
+      "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
+      "first_seen_at": "2026-12-15T19:28:34.573866+00:00",
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
+    },
     {
       "id": "4cb143218c985061423f",
       "url": "https://www.ndrc.gov.cn/xwdt/dt/dfdt/202612/t20261214_1410556.html",
@@ -81,7 +112,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-12-14T13:55:39.825329+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "5466d49aa4256ae11051",
@@ -96,7 +127,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-12-14T13:55:39.825329+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "fffb483d0ea1eb456a03",
@@ -111,7 +142,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-12-10T14:21:18.964892+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "1bd2cd4dfe46ddae00ba",
@@ -126,7 +157,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-12-09T11:09:17.688253+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "1d2699b09c2f5f83ae04",
@@ -201,7 +232,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-12-08T10:52:22.569426+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "7c84d033efa1e39d1feb",
@@ -216,7 +247,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-12-07T07:56:56.282392+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "03fe2cb6625855d3aa04",
@@ -231,7 +262,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-12-05T07:35:13.901134+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "64f2d6bce403fec8d38a",
@@ -291,7 +322,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-27T08:16:55.551600+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "b86fd2f519bb568fe8f7",
@@ -306,7 +337,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-23T07:26:41.625964+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "f5c28027f8581ca2f8c3",
@@ -321,7 +352,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-20T07:04:43.595388+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "f6b7957252bb3dc206d8",
@@ -441,7 +472,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-20T07:04:43.595388+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "468643d07730633a5376",
@@ -456,7 +487,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-18T07:17:13.090567+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "35ef338a08996d17e44f",
@@ -531,7 +562,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-12T02:34:01.570096+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "89803c6d14bea5afdc29",
@@ -651,7 +682,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-12T02:34:01.570096+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "e9416497dd8a9d280563",
@@ -666,7 +697,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-12T02:34:01.570096+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "a07dcf2e4335076ce25d",
@@ -681,7 +712,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-12T02:34:01.570096+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "4d820c632a1d64ba8e94",
@@ -696,7 +727,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-12T02:34:01.570096+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "c88149b07db9b1eb48a3",
@@ -711,7 +742,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-12T02:34:01.570096+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "e9b597c813ceef4c5f29",
@@ -726,7 +757,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-12T02:34:01.570096+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "3b02139f93a468120144",
@@ -741,7 +772,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-12T02:34:01.570096+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "3047a512f829a4e8277a",
@@ -756,7 +787,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-12T02:34:01.570096+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "4396b70eb5a85e2c07fb",
@@ -771,7 +802,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-12T02:34:01.570096+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "41236c64ed63262ac3df",
@@ -786,7 +817,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-12T02:34:01.570096+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "7c3b6eeaf04d50dd8aad",
@@ -1056,7 +1087,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-11T06:48:43.871675+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "4ffabbf58101c7c6619c",
@@ -1071,7 +1102,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-11T06:48:43.871675+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     },
     {
       "id": "1bac7672a3b7a83ab1f7",
@@ -1101,7 +1132,7 @@
       "review_status": "unverified_candidate",
       "reason": "由官方公告列表自动发现；尚未核对正文、资金数额和实际执行状态",
       "first_seen_at": "2026-11-11T06:48:43.871675+00:00",
-      "last_seen_at": "2026-12-14T13:55:39.825329+00:00"
+      "last_seen_at": "2026-12-15T19:28:34.573866+00:00"
     }
   ]
 }

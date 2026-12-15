@@ -1,12 +1,19 @@
 {
-  "checked_at": "2026-12-14T13:57:06.194830+00:00",
+  "checked_at": "2026-12-15T19:29:22.733967+00:00",
   "index_state": "ok",
   "next_expected_month": "2026-11",
-  "release_state": "official_release_not_verified",
-  "new_month_pages_found": 1,
-  "new_points_added": 0,
+  "release_state": "official_release_discovered",
+  "new_month_pages_found": 2,
+  "new_points_added": 13,
   "failed_pages": 0,
-  "monthly_checks": [],
-  "latest_stored_month": "2026-10",
+  "monthly_checks": [
+    {
+      "period": "2026-11",
+      "status": "ok",
+      "rows": 68,
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html"
+    }
+  ],
+  "latest_stored_month": "2026-11",
   "note": "未核实新月份官方公报时保留旧数据；不可断言尚未发布，也不得补造指标。"
 }
