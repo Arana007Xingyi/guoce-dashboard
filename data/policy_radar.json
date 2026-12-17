@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:14:33.454203+08:00",
+  "updated_at": "2026-12-17T10:31:07.758240+08:00",
   "source_updated_at": "2026-12-16T11:42:14.960906+00:00",
   "finance_sources": [
     {
@@ -116,7 +116,7 @@
     },
     {
       "source": "中国政府网",
-      "links": 38,
+      "links": 35,
       "attempted": 0,
       "dated": 0,
       "matches": 0,
@@ -146,7 +146,7 @@
         },
         {
           "source": "中国政府网",
-          "links": 38,
+          "links": 35,
           "attempted": 0,
           "dated": 0,
           "matches": 0,
@@ -159,7 +159,7 @@
     },
     {
       "source": "新华社",
-      "links": 198,
+      "links": 188,
       "attempted": 1,
       "dated": 1,
       "matches": 0,
@@ -179,7 +179,7 @@
         },
         {
           "source": "新华社",
-          "links": 198,
+          "links": 188,
           "attempted": 1,
           "dated": 1,
           "matches": 0,
@@ -318,11 +318,11 @@
     },
     {
       "source": "金融监管总局",
-      "error": "403 Client Error: Forbidden for url: https://www.nfra.gov.cn/cn/view/pages/ItemList.html?itemId=928&itemPId=928&itemUrl=ItemListRightList.html"
+      "error": "未识别有效链接或完整发布日期"
     },
     {
       "source": "金融监管总局",
-      "error": "403 Client Error: Forbidden for url: https://www.nfra.gov.cn/cn/view/pages/zhengwuxinxi/zhengwuxinxi.html"
+      "error": "未识别有效链接或完整发布日期"
     },
     {
       "source": "中央汇金",
