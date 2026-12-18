@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T10:39:16.319734+08:00",
-  "source_updated_at": "2026-12-17T05:43:09.884695+00:00",
+  "updated_at": "2026-12-18T16:52:40.594375+08:00",
+  "source_updated_at": "2026-12-18T05:10:09.677081+00:00",
   "finance_sources": [
     {
       "source": "央行",
@@ -116,7 +116,7 @@
     },
     {
       "source": "中国政府网",
-      "links": 33,
+      "links": 29,
       "attempted": 0,
       "dated": 0,
       "matches": 0,
@@ -146,7 +146,7 @@
         },
         {
           "source": "中国政府网",
-          "links": 33,
+          "links": 29,
           "attempted": 0,
           "dated": 0,
           "matches": 0,
@@ -159,12 +159,12 @@
     },
     {
       "source": "新华社",
-      "links": 185,
-      "attempted": 2,
-      "dated": 2,
+      "links": 181,
+      "attempted": 0,
+      "dated": 0,
       "matches": 0,
       "errors": 0,
-      "status": "parsed",
+      "status": "unverified",
       "endpoint": "https://www.news.cn/",
       "attempts": [
         {
@@ -179,12 +179,12 @@
         },
         {
           "source": "新华社",
-          "links": 185,
-          "attempted": 2,
-          "dated": 2,
+          "links": 181,
+          "attempted": 0,
+          "dated": 0,
           "matches": 0,
           "errors": 0,
-          "status": "parsed",
+          "status": "unverified",
           "endpoint": "https://www.news.cn/"
         }
       ],
@@ -307,7 +307,7 @@
   ],
   "document_candidates": [],
   "coverage": {
-    "parsed": 3,
+    "parsed": 2,
     "total": 7,
     "degraded": true
   },
