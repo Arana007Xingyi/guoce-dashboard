@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:52:40.594375+08:00",
+  "updated_at": "2026-12-18T23:41:53.141767+08:00",
   "source_updated_at": "2026-12-18T05:10:09.677081+00:00",
   "finance_sources": [
     {
@@ -27,7 +27,7 @@
     },
     {
       "source": "证监会",
-      "links": 21,
+      "links": 22,
       "attempted": 10,
       "dated": 10,
       "matches": 0,
@@ -37,7 +37,7 @@
       "attempts": [
         {
           "source": "证监会",
-          "links": 21,
+          "links": 22,
           "attempted": 10,
           "dated": 10,
           "matches": 0,
@@ -116,7 +116,7 @@
     },
     {
       "source": "中国政府网",
-      "links": 29,
+      "links": 30,
       "attempted": 0,
       "dated": 0,
       "matches": 0,
@@ -146,7 +146,7 @@
         },
         {
           "source": "中国政府网",
-          "links": 29,
+          "links": 30,
           "attempted": 0,
           "dated": 0,
           "matches": 0,
@@ -159,12 +159,12 @@
     },
     {
       "source": "新华社",
-      "links": 181,
-      "attempted": 0,
-      "dated": 0,
+      "links": 186,
+      "attempted": 1,
+      "dated": 1,
       "matches": 0,
       "errors": 0,
-      "status": "unverified",
+      "status": "parsed",
       "endpoint": "https://www.news.cn/",
       "attempts": [
         {
@@ -179,12 +179,12 @@
         },
         {
           "source": "新华社",
-          "links": 181,
-          "attempted": 0,
-          "dated": 0,
+          "links": 186,
+          "attempted": 1,
+          "dated": 1,
           "matches": 0,
           "errors": 0,
-          "status": "unverified",
+          "status": "parsed",
           "endpoint": "https://www.news.cn/"
         }
       ],
@@ -307,7 +307,7 @@
   ],
   "document_candidates": [],
   "coverage": {
-    "parsed": 2,
+    "parsed": 3,
     "total": 7,
     "degraded": true
   },
