@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:43:48.364672+08:00",
+  "updated_at": "2026-12-20T02:54:03.468521+08:00",
   "source_updated_at": "2026-12-19T05:00:11.161208+00:00",
   "finance_sources": [
     {
@@ -159,7 +159,7 @@
     },
     {
       "source": "新华社",
-      "links": 181,
+      "links": 183,
       "attempted": 0,
       "dated": 0,
       "matches": 0,
@@ -179,7 +179,7 @@
         },
         {
           "source": "新华社",
-          "links": 181,
+          "links": 183,
           "attempted": 0,
           "dated": 0,
           "matches": 0,
