@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T05:10:23.981375+00:00",
+  "updated_at": "2026-12-19T05:00:24.475846+00:00",
   "methodology": "仅提取官方网页文号、资金用途短语及官方附件链接。未阅读附件明细，不自动填项目金额或认定拨款支付。若提取失败，显式展示未核验。",
   "items": [
     {
@@ -1205,11 +1205,75 @@
       "url": "https://drc.gd.gov.cn/xmgg/content/post_4995041.html",
       "checked_at": "2026-12-18T05:10:23.981375+00:00",
       "status": "extracted"
+    },
+    {
+      "document_number": null,
+      "purpose_excerpt": "政策和重点",
+      "document_kind": "重大项目或投资工作公告",
+      "mentions_attachments": false,
+      "attachments": [],
+      "source_url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261218_1410714.html",
+      "source_hash": "c1932c982470aafdfd38d75de165344f7ed74a4ec1c5ed246b60fa9f807b109a",
+      "caution": "正文已提取文件元信息；并未验证附件中项目或具体金额，不代表资金实际拨付/支付或项目竣工。",
+      "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261218_1410714.html",
+      "checked_at": "2026-12-19T05:00:24.475846+00:00",
+      "status": "extracted"
+    },
+    {
+      "document_number": null,
+      "purpose_excerpt": null,
+      "document_kind": "重大项目或投资工作公告",
+      "mentions_attachments": true,
+      "attachments": [
+        {
+          "title": "查询下载",
+          "url": "https://drc.gd.gov.cn/cxxz/index.html"
+        },
+        {
+          "title": "广东省工程招标核准意见表.pdf",
+          "url": "https://drc.gd.gov.cn/attachment/0/633/633153/5007164.pdf"
+        }
+      ],
+      "source_url": "https://drc.gd.gov.cn/xmgg/content/post_5007164.html",
+      "source_hash": "a875a25b031c5a91eb99c36b9b24ab0bcbfe00ace6677d5a14b27bbf06fb529b",
+      "caution": "正文已提取文件元信息；并未验证附件中项目或具体金额，不代表资金实际拨付/支付或项目竣工。",
+      "url": "https://drc.gd.gov.cn/xmgg/content/post_5007164.html",
+      "checked_at": "2026-12-19T05:00:24.475846+00:00",
+      "status": "extracted"
+    },
+    {
+      "document_number": null,
+      "purpose_excerpt": null,
+      "document_kind": "重大项目或投资工作公告",
+      "mentions_attachments": true,
+      "attachments": [
+        {
+          "title": "查询下载",
+          "url": "https://drc.gd.gov.cn/cxxz/index.html"
+        },
+        {
+          "title": "广东省工程招标核准意见表.pdf",
+          "url": "https://drc.gd.gov.cn/attachment/0/633/633152/5007163.pdf"
+        }
+      ],
+      "source_url": "https://drc.gd.gov.cn/xmgg/content/post_5007163.html",
+      "source_hash": "e87a77c44a088be5d0dabb1533823d8ec0b0d0e18976d2fe3596abeb525bad3e",
+      "caution": "正文已提取文件元信息；并未验证附件中项目或具体金额，不代表资金实际拨付/支付或项目竣工。",
+      "url": "https://drc.gd.gov.cn/xmgg/content/post_5007163.html",
+      "checked_at": "2026-12-19T05:00:24.475846+00:00",
+      "status": "extracted"
+    },
+    {
+      "url": "https://drc.gd.gov.cn/hdjlpt/yjzj/answer/54856",
+      "checked_at": "2026-12-19T05:00:24.475846+00:00",
+      "status": "unavailable",
+      "error": "ValueError",
+      "caution": "未能提取网页正文，不能认为文件没有附件或没有资金"
     }
   ],
   "last_run": {
-    "checked": 1,
-    "extracted": 1,
-    "failed": 0
+    "checked": 4,
+    "extracted": 3,
+    "failed": 1
   }
 }
