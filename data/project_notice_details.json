@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T05:00:24.475846+00:00",
+  "updated_at": "2026-12-20T04:51:32.094943+00:00",
   "methodology": "仅提取官方网页文号、资金用途短语及官方附件链接。未阅读附件明细，不自动填项目金额或认定拨款支付。若提取失败，显式展示未核验。",
   "items": [
     {
@@ -1272,8 +1272,8 @@
     }
   ],
   "last_run": {
-    "checked": 4,
-    "extracted": 3,
-    "failed": 1
+    "checked": 0,
+    "extracted": 0,
+    "failed": 0
   }
 }
