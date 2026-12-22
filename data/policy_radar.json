@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:00:11.829838+08:00",
+  "updated_at": "2026-12-22T23:46:17.970793+08:00",
   "source_updated_at": "2026-12-22T06:37:40.437760+00:00",
   "finance_sources": [
     {
@@ -160,8 +160,8 @@
     {
       "source": "新华社",
       "links": 185,
-      "attempted": 2,
-      "dated": 2,
+      "attempted": 1,
+      "dated": 1,
       "matches": 0,
       "errors": 0,
       "status": "parsed",
@@ -180,8 +180,8 @@
         {
           "source": "新华社",
           "links": 185,
-          "attempted": 2,
-          "dated": 2,
+          "attempted": 1,
+          "dated": 1,
           "matches": 0,
           "errors": 0,
           "status": "parsed",
