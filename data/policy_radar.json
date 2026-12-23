@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:04:51.256507+08:00",
+  "updated_at": "2026-12-23T09:15:32.770597+08:00",
   "source_updated_at": "2026-12-22T06:37:40.437760+00:00",
   "finance_sources": [
     {
@@ -27,13 +27,13 @@
     },
     {
       "source": "证监会",
-      "links": 18,
-      "attempted": 10,
-      "dated": 10,
+      "links": 0,
+      "attempted": 0,
+      "dated": 0,
       "matches": 0,
-      "errors": 0,
-      "status": "parsed",
-      "endpoint": "https://www.csrc.gov.cn/",
+      "errors": 1,
+      "status": "error",
+      "endpoint": "https://www.csrc.gov.cn/csrc/xwfb/index.shtml",
       "attempts": [
         {
           "source": "证监会",
@@ -47,12 +47,12 @@
         },
         {
           "source": "证监会",
-          "links": 18,
-          "attempted": 10,
-          "dated": 10,
+          "links": 0,
+          "attempted": 0,
+          "dated": 0,
           "matches": 0,
-          "errors": 0,
-          "status": "parsed",
+          "errors": 1,
+          "status": "error",
           "endpoint": "https://www.csrc.gov.cn/"
         }
       ],
@@ -169,7 +169,7 @@
     },
     {
       "source": "新华社",
-      "links": 185,
+      "links": 190,
       "attempted": 1,
       "dated": 1,
       "matches": 0,
@@ -189,7 +189,7 @@
         },
         {
           "source": "新华社",
-          "links": 185,
+          "links": 190,
           "attempted": 1,
           "dated": 1,
           "matches": 0,
@@ -317,7 +317,7 @@
   ],
   "document_candidates": [],
   "coverage": {
-    "parsed": 3,
+    "parsed": 2,
     "total": 7,
     "degraded": true
   },
@@ -329,6 +329,10 @@
     {
       "source": "证监会",
       "error": "HTTPSConnectionPool(host='www.csrc.gov.cn', port=443): Max retries exceeded with url: /csrc/xwfb/index.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(hos"
+    },
+    {
+      "source": "证监会",
+      "error": "HTTPSConnectionPool(host='www.csrc.gov.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.csrc.gov.cn', "
     },
     {
       "source": "金融监管总局",
