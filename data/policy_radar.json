@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:27:38.091441+08:00",
+  "updated_at": "2026-12-25T04:12:17.702931+08:00",
   "source_updated_at": "2026-12-24T05:56:44.954308+00:00",
   "finance_sources": [
     {
@@ -159,7 +159,7 @@
     },
     {
       "source": "新华社",
-      "links": 187,
+      "links": 188,
       "attempted": 2,
       "dated": 2,
       "matches": 0,
@@ -179,7 +179,7 @@
         },
         {
           "source": "新华社",
-          "links": 187,
+          "links": 188,
           "attempted": 2,
           "dated": 2,
           "matches": 0,
@@ -318,11 +318,11 @@
     },
     {
       "source": "金融监管总局",
-      "error": "403 Client Error: Forbidden for url: https://www.nfra.gov.cn/cn/view/pages/ItemList.html?itemId=928&itemPId=928&itemUrl=ItemListRightList.html"
+      "error": "未识别有效链接或完整发布日期"
     },
     {
       "source": "金融监管总局",
-      "error": "403 Client Error: Forbidden for url: https://www.nfra.gov.cn/cn/view/pages/zhengwuxinxi/zhengwuxinxi.html"
+      "error": "未识别有效链接或完整发布日期"
     },
     {
       "source": "中央汇金",
