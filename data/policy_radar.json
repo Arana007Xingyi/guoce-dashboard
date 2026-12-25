@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T08:21:10.030040+08:00",
-  "source_updated_at": "2026-12-24T05:56:44.954308+00:00",
+  "updated_at": "2026-12-25T14:31:23.693240+08:00",
+  "source_updated_at": "2026-12-25T05:50:46.616256+00:00",
   "finance_sources": [
     {
       "source": "央行",
@@ -27,23 +27,33 @@
     },
     {
       "source": "证监会",
-      "links": 22,
+      "links": 18,
       "attempted": 10,
       "dated": 10,
       "matches": 0,
       "errors": 0,
       "status": "parsed",
-      "endpoint": "https://www.csrc.gov.cn/csrc/xwfb/index.shtml",
+      "endpoint": "https://www.csrc.gov.cn/",
       "attempts": [
         {
           "source": "证监会",
-          "links": 22,
+          "links": 0,
+          "attempted": 0,
+          "dated": 0,
+          "matches": 0,
+          "errors": 1,
+          "status": "error",
+          "endpoint": "https://www.csrc.gov.cn/csrc/xwfb/index.shtml"
+        },
+        {
+          "source": "证监会",
+          "links": 18,
           "attempted": 10,
           "dated": 10,
           "matches": 0,
           "errors": 0,
           "status": "parsed",
-          "endpoint": "https://www.csrc.gov.cn/csrc/xwfb/index.shtml"
+          "endpoint": "https://www.csrc.gov.cn/"
         }
       ],
       "channel": "news"
@@ -159,9 +169,9 @@
     },
     {
       "source": "新华社",
-      "links": 190,
-      "attempted": 2,
-      "dated": 2,
+      "links": 186,
+      "attempted": 1,
+      "dated": 1,
       "matches": 0,
       "errors": 0,
       "status": "parsed",
@@ -179,9 +189,9 @@
         },
         {
           "source": "新华社",
-          "links": 190,
-          "attempted": 2,
-          "dated": 2,
+          "links": 186,
+          "attempted": 1,
+          "dated": 1,
           "matches": 0,
           "errors": 0,
           "status": "parsed",
@@ -317,6 +327,10 @@
       "error": "未识别到符合条件且带日期的政策"
     },
     {
+      "source": "证监会",
+      "error": "HTTPSConnectionPool(host='www.csrc.gov.cn', port=443): Max retries exceeded with url: /csrc/xwfb/index.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(hos"
+    },
+    {
       "source": "金融监管总局",
       "error": "未识别有效链接或完整发布日期"
     },
@@ -381,5 +395,25 @@
       "candidate_level": "A"
     }
   ],
-  "events": []
+  "events": [
+    {
+      "signal": "joint",
+      "name": "三部门联合政策",
+      "candidate_level": "S",
+      "status": "待核实",
+      "title": "关于深入贯彻民营经济促进法实施“法治护航民营经济”行动若干重点举措的通知(发改民营〔2026〕1730号)",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410782.html",
+      "date": "2026-12-24",
+      "source": "国家发展改革委·政策通知",
+      "collection_channel": "existing_feed",
+      "matched": [
+        "人民银行",
+        "金融监管总局",
+        "证监会",
+        "联合"
+      ],
+      "related_reports": [],
+      "verification": "单来源候选，待核实"
+    }
+  ]
 }
