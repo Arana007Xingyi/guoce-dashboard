@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-25T05:52:01.805378+00:00",
+  "checked_at": "2026-12-26T05:45:18.123964+00:00",
   "index_state": "ok",
   "next_expected_month": "2026-12",
   "release_state": "official_release_not_verified",
-  "new_month_pages_found": 1,
+  "new_month_pages_found": 2,
   "new_points_added": 0,
   "failed_pages": 0,
   "monthly_checks": [],
