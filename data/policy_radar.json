@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:51:26.431553+08:00",
+  "updated_at": "2026-12-26T11:27:04.009981+08:00",
   "source_updated_at": "2026-12-25T05:50:46.616256+00:00",
   "finance_sources": [
     {
@@ -27,23 +27,33 @@
     },
     {
       "source": "证监会",
-      "links": 20,
+      "links": 16,
       "attempted": 10,
       "dated": 10,
       "matches": 0,
       "errors": 0,
       "status": "parsed",
-      "endpoint": "https://www.csrc.gov.cn/csrc/xwfb/index.shtml",
+      "endpoint": "https://www.csrc.gov.cn/",
       "attempts": [
         {
           "source": "证监会",
-          "links": 20,
+          "links": 0,
+          "attempted": 0,
+          "dated": 0,
+          "matches": 0,
+          "errors": 1,
+          "status": "error",
+          "endpoint": "https://www.csrc.gov.cn/csrc/xwfb/index.shtml"
+        },
+        {
+          "source": "证监会",
+          "links": 16,
           "attempted": 10,
           "dated": 10,
           "matches": 0,
           "errors": 0,
           "status": "parsed",
-          "endpoint": "https://www.csrc.gov.cn/csrc/xwfb/index.shtml"
+          "endpoint": "https://www.csrc.gov.cn/"
         }
       ],
       "channel": "news"
@@ -159,7 +169,7 @@
     },
     {
       "source": "新华社",
-      "links": 190,
+      "links": 188,
       "attempted": 2,
       "dated": 2,
       "matches": 0,
@@ -179,7 +189,7 @@
         },
         {
           "source": "新华社",
-          "links": 190,
+          "links": 188,
           "attempted": 2,
           "dated": 2,
           "matches": 0,
@@ -315,6 +325,10 @@
     {
       "source": "工业和信息化部·政策通知",
       "error": "未识别到符合条件且带日期的政策"
+    },
+    {
+      "source": "证监会",
+      "error": "HTTPSConnectionPool(host='www.csrc.gov.cn', port=443): Max retries exceeded with url: /csrc/xwfb/index.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(hos"
     },
     {
       "source": "金融监管总局",
