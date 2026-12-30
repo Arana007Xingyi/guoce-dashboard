@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:06:38.355084+08:00",
+  "updated_at": "2026-12-30T23:00:30.760713+08:00",
   "source_updated_at": "2026-12-30T06:07:33.509815+00:00",
   "finance_sources": [
     {
@@ -126,7 +126,7 @@
       "attempts": [
         {
           "source": "中国政府网",
-          "links": 20,
+          "links": 21,
           "attempted": 0,
           "dated": 0,
           "matches": 0,
@@ -159,7 +159,7 @@
     },
     {
       "source": "新华社",
-      "links": 191,
+      "links": 195,
       "attempted": 1,
       "dated": 1,
       "matches": 0,
@@ -179,7 +179,7 @@
         },
         {
           "source": "新华社",
-          "links": 191,
+          "links": 195,
           "attempted": 1,
           "dated": 1,
           "matches": 0,
