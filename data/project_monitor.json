@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T06:59:09.023223+00:00",
+  "updated_at": "2026-12-30T06:08:15.228080+00:00",
   "methodology": "人工核验正式台账与自动监测候选线索分离。监测只提出待核查变化，不自动认定开工、拨付、支付或竣工。",
   "records": {
     "p-sanxia-channel": {
@@ -16,7 +16,7 @@
         "source_url": "https://www.ndrc.gov.cn/xwdt/wszb/7yxwfbh/wzsl/202607/t20260731_1406816.html"
       },
       "source_hash": "21c764f3ad9ede40181fb077eb704b75201b001deaa41eaef996cdd49f9f4b9a",
-      "last_checked_at": "2026-12-29T06:59:09.023223+00:00",
+      "last_checked_at": "2026-12-30T06:08:15.228080+00:00",
       "check_status": "ok",
       "last_error": null
     },
@@ -33,7 +33,7 @@
         "source_url": "https://www.ndrc.gov.cn/xwdt/wszb/7yxwfbh/wzsl/202607/t20260731_1406816.html"
       },
       "source_hash": "2ecf520186d87248e10d9fcb52adcfae94caefbf33f430eccf3750ad0756981e",
-      "last_checked_at": "2026-12-29T06:59:09.023223+00:00",
+      "last_checked_at": "2026-12-30T06:08:15.228080+00:00",
       "check_status": "ok",
       "last_error": null
     },
@@ -50,7 +50,7 @@
         "source_url": "https://www.ndrc.gov.cn/xwdt/wszb/7yxwfbh/wzsl/202607/t20260731_1406816.html"
       },
       "source_hash": "43e65d59d0d4649ef7c676424d9199c02a0ebfce5bc44262c0bfe1a6dc78ebfb",
-      "last_checked_at": "2026-12-29T06:59:09.023223+00:00",
+      "last_checked_at": "2026-12-30T06:08:15.228080+00:00",
       "check_status": "ok",
       "last_error": null
     },
@@ -67,7 +67,7 @@
         "source_url": "https://www.ndrc.gov.cn/xwdt/wszb/7yxwfbh/wzsl/202607/t20260731_1406816.html"
       },
       "source_hash": "3b735a4126018f792d039fefee0374749d76642a26b0be8d8540282e68a0ccb1",
-      "last_checked_at": "2026-12-29T06:59:09.023223+00:00",
+      "last_checked_at": "2026-12-30T06:08:15.228080+00:00",
       "check_status": "ok",
       "last_error": null
     },
@@ -84,7 +84,7 @@
         "source_url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202610/t20261009_4002434.htm"
       },
       "source_hash": "86e2bdcda7f9b5a396806616c0508347178b1e742b6b2512972ea43573c69ea5",
-      "last_checked_at": "2026-12-29T06:59:09.023223+00:00",
+      "last_checked_at": "2026-12-30T06:08:15.228080+00:00",
       "check_status": "ok",
       "last_error": null
     },
@@ -101,7 +101,7 @@
         "source_url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202610/t20261009_4002434.htm"
       },
       "source_hash": "83339f84701e2889c9c86ec9c916c99d89e40829f85649b081f63c56c5608a61",
-      "last_checked_at": "2026-12-29T06:59:09.023223+00:00",
+      "last_checked_at": "2026-12-30T06:08:15.228080+00:00",
       "check_status": "ok",
       "last_error": null
     },
@@ -118,7 +118,7 @@
         "source_url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202610/t20261009_4002434.htm"
       },
       "source_hash": "d243912ddc8f574b03a418c2871506ef642ae4ddc64949530af042b910f7e8b1",
-      "last_checked_at": "2026-12-29T06:59:09.023223+00:00",
+      "last_checked_at": "2026-12-30T06:08:15.228080+00:00",
       "check_status": "ok",
       "last_error": null
     },
@@ -135,7 +135,7 @@
         "source_url": "https://www.ndrc.gov.cn/xwdt/wszb/7yxwfbh/wzsl/202607/t20260731_1406816.html"
       },
       "source_hash": "2b45553cc555eace51114882a8fc146cbab4b8ba7fa9620a60fcf4ff77f6617e",
-      "last_checked_at": "2026-12-29T06:59:09.023223+00:00",
+      "last_checked_at": "2026-12-30T06:08:15.228080+00:00",
       "check_status": "ok",
       "last_error": null
     },
@@ -152,7 +152,7 @@
         "source_url": "https://www.ndrc.gov.cn/xwdt/dt/dfdt/202611/t20261104_1408547.html"
       },
       "source_hash": "e7654548c488cce5ca6ac1fee922a0f0cbd2c2bb4510c8236b461a6bedf7753b",
-      "last_checked_at": "2026-12-29T06:59:09.023223+00:00",
+      "last_checked_at": "2026-12-30T06:08:15.228080+00:00",
       "check_status": "ok",
       "last_error": null
     }
@@ -322,6 +322,43 @@
       "record_ids": [],
       "review_status": "unverified_candidate",
       "reason": "新采集的官方文件标题符合项目或资金关键词；具体执行事实未核实"
+    },
+    {
+      "id": "c9b85331e9e5ab040c13",
+      "url": "https://www.mee.gov.cn/zcwj/gwywj/202612/t20261229_1192369.shtml",
+      "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+      "date": "2026-12-29",
+      "source": "生态环境部·国务院文件",
+      "detected_at": "2026-12-30T06:08:15.228080+00:00",
+      "record_ids": [],
+      "review_status": "unverified_candidate",
+      "reason": "新采集的官方文件标题符合项目或资金关键词；具体执行事实未核实"
+    },
+    {
+      "id": "6c4a459006b1106a0e2a",
+      "url": "https://www.gov.cn/zhengce/202612/content_7089970.htm",
+      "title": "近日，经国务院同意，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。",
+      "date": "2026-12-29",
+      "source": "国务院·政策文件",
+      "detected_at": "2026-12-30T06:08:15.228080+00:00",
+      "record_ids": [
+        "f-tradein"
+      ],
+      "review_status": "unverified_candidate",
+      "reason": "新采集的官方文件标题符合项目或资金关键词；具体执行事实未核实"
+    },
+    {
+      "id": "7f6396085bd1608f9fa8",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html",
+      "title": "关于2027年实施大规模设备更新和消费品以旧换新政策的通知(发改环资〔2026〕1897号)",
+      "date": "2026-12-29",
+      "source": "国家发展改革委·政策通知",
+      "detected_at": "2026-12-30T06:08:15.228080+00:00",
+      "record_ids": [
+        "f-tradein"
+      ],
+      "review_status": "unverified_candidate",
+      "reason": "新采集的官方文件标题符合项目或资金关键词；具体执行事实未核实"
     }
   ],
   "seen_policy_urls": [
@@ -345,6 +382,7 @@
     "https://www.gov.cn/zhengce/202612/content_7089648.htm",
     "https://www.gov.cn/zhengce/202612/content_7089843.htm",
     "https://www.gov.cn/zhengce/202612/content_7089847.htm",
+    "https://www.gov.cn/zhengce/202612/content_7089970.htm",
     "https://www.gov.cn/zhengce/content/202610/content_7084107.htm",
     "https://www.gov.cn/zhengce/content/202610/content_7084279.htm",
     "https://www.gov.cn/zhengce/content/202611/content_7085098.htm",
@@ -372,6 +410,7 @@
     "https://www.mee.gov.cn/zcwj/gwywj/202611/t20261124_1187248.shtml",
     "https://www.mee.gov.cn/zcwj/gwywj/202612/t20261201_1187986.shtml",
     "https://www.mee.gov.cn/zcwj/gwywj/202612/t20261221_1190244.shtml",
+    "https://www.mee.gov.cn/zcwj/gwywj/202612/t20261229_1192369.shtml",
     "https://www.mee.gov.cn/zcwj/zyygwj/202604/t20260414_1148851.shtml",
     "https://www.mee.gov.cn/zcwj/zyygwj/202604/t20260422_1149910.shtml",
     "https://www.mee.gov.cn/zcwj/zyygwj/202604/t20260423_1149959.shtml",
@@ -388,6 +427,7 @@
     "https://www.mee.gov.cn/zcwj/zyygwj/202610/t20261022_1184320.shtml",
     "https://www.mee.gov.cn/zcwj/zyygwj/202611/t20261117_1186886.shtml",
     "https://www.mee.gov.cn/zcwj/zyygwj/202612/t20261207_1188894.shtml",
+    "https://www.mee.gov.cn/zcwj/zyygwj/202612/t20261229_1192372.shtml",
     "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202410/t20241021_1393729.html",
     "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202412/t20241211_1394960.html",
     "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202412/t20241223_1395117.html",
@@ -445,6 +485,7 @@
     "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261221_1410716.html",
     "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261221_1410721.html",
     "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410782.html",
-    "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410783.html"
+    "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410783.html",
+    "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html"
   ]
 }

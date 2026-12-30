@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T06:59:28.730589+00:00",
+  "updated_at": "2026-12-30T06:08:34.045914+00:00",
   "methodology": "指数历史收盘及接口字段来自中证指数官网。接口字段 peg 被第三方实现解释为PE，但未核实是否为滚动PE-TTM；pe_ttm为旧存储字段名，并不构成口径认证。pe_percentile仅表示同一接口历史样本分布位置且待核实，不是行业估值百分位。接口amount字段成交金额单位未由官方文档验证，禁止转换成元/亿元或绘制有金额单位的成交额图。PB暂无可靠同口径历史数据。ETF收盘来自第三方K线（无凭据时腾讯备用源），未核实成交金额字段。行业与ETF/宽基指数仅研究性映射，不能据此判断行业高低估。 细分指数包括中证半导体931865、中证机器人H30590、中证新能源汽车产业930997、中证医药卫生000933（代码来自各自官方编制或事实清单）；某些指数PE可能缺失，缺失不解释为低估或零。",
   "sources": {
     "index": "https://www.csindex.com.cn/csindex-home/perf/index-perf",
@@ -10521,11 +10521,18 @@
           "turnover_unit": "source_units_unconfirmed",
           "pe_ttm": 13.04,
           "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
+        },
+        {
+          "date": "2026-12-29",
+          "close": 3912.01,
+          "turnover_unit": "source_units_unconfirmed",
+          "pe_ttm": 13.08,
+          "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
         }
       ],
-      "pe_percentile": 53.8,
+      "pe_percentile": 55.3,
       "provider": "CSI official",
-      "last_data_date": "2026-12-28",
+      "last_data_date": "2026-12-29",
       "pe_source_field": "peg",
       "pe_basis_verified": false,
       "pe_basis_note": "CSI interface peg field is interpreted as PE by independent client code; official TTM definition not yet verified.",
@@ -21046,11 +21053,18 @@
           "turnover_unit": "source_units_unconfirmed",
           "pe_ttm": 11.99,
           "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
+        },
+        {
+          "date": "2026-12-29",
+          "close": 2756.52,
+          "turnover_unit": "source_units_unconfirmed",
+          "pe_ttm": 12.02,
+          "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
         }
       ],
-      "pe_percentile": 84.0,
+      "pe_percentile": 84.4,
       "provider": "CSI official",
-      "last_data_date": "2026-12-28",
+      "last_data_date": "2026-12-29",
       "pe_source_field": "peg",
       "pe_basis_verified": false,
       "pe_basis_note": "CSI interface peg field is interpreted as PE by independent client code; official TTM definition not yet verified.",
@@ -31571,11 +31585,18 @@
           "turnover_unit": "source_units_unconfirmed",
           "pe_ttm": 20.83,
           "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
+        },
+        {
+          "date": "2026-12-29",
+          "close": 6316.01,
+          "turnover_unit": "source_units_unconfirmed",
+          "pe_ttm": 20.82,
+          "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
         }
       ],
-      "pe_percentile": 56.0,
+      "pe_percentile": 55.9,
       "provider": "CSI official",
-      "last_data_date": "2026-12-28",
+      "last_data_date": "2026-12-29",
       "pe_source_field": "peg",
       "pe_basis_verified": false,
       "pe_basis_note": "CSI interface peg field is interpreted as PE by independent client code; official TTM definition not yet verified.",
@@ -42096,11 +42117,18 @@
           "turnover_unit": "source_units_unconfirmed",
           "pe_ttm": 23.89,
           "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
+        },
+        {
+          "date": "2026-12-29",
+          "close": 5933.72,
+          "turnover_unit": "source_units_unconfirmed",
+          "pe_ttm": 24.01,
+          "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
         }
       ],
-      "pe_percentile": 38.8,
+      "pe_percentile": 39.7,
       "provider": "CSI official",
-      "last_data_date": "2026-12-28",
+      "last_data_date": "2026-12-29",
       "pe_source_field": "peg",
       "pe_basis_verified": false,
       "pe_basis_note": "CSI interface peg field is interpreted as PE by independent client code; official TTM definition not yet verified.",
@@ -52614,11 +52642,18 @@
           "turnover_unit": "source_units_unconfirmed",
           "pe_ttm": 15.94,
           "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
+        },
+        {
+          "date": "2026-12-29",
+          "close": 4825.99,
+          "turnover_unit": "source_units_unconfirmed",
+          "pe_ttm": 16.0,
+          "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
         }
       ],
-      "pe_percentile": 45.9,
+      "pe_percentile": 47.1,
       "provider": "CSI official",
-      "last_data_date": "2026-12-28",
+      "last_data_date": "2026-12-29",
       "pe_source_field": "peg",
       "pe_basis_verified": false,
       "pe_basis_note": "CSI interface peg field is interpreted as PE by independent client code; official TTM definition not yet verified.",
@@ -56374,14 +56409,21 @@
         {
           "date": "2026-12-29",
           "close": 3.988,
-          "volume": 10237591.0,
+          "volume": 10302305.0,
+          "volume_unit": "hands",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
+        },
+        {
+          "date": "2026-12-30",
+          "close": 4.034,
+          "volume": 8894066.0,
           "volume_unit": "hands",
           "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
         }
       ],
       "pe_percentile": null,
       "provider": "Tencent unofficial free API",
-      "last_data_date": "2026-12-29",
+      "last_data_date": "2026-12-30",
       "pe_percentile_verified": false
     },
     {
@@ -60131,15 +60173,22 @@
         },
         {
           "date": "2026-12-29",
-          "close": 6.354,
-          "volume": 2345744.0,
+          "close": 6.36,
+          "volume": 2367773.0,
+          "volume_unit": "hands",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
+        },
+        {
+          "date": "2026-12-30",
+          "close": 6.374,
+          "volume": 2828266.0,
           "volume_unit": "hands",
           "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
         }
       ],
       "pe_percentile": null,
       "provider": "Tencent unofficial free API",
-      "last_data_date": "2026-12-29",
+      "last_data_date": "2026-12-30",
       "pe_percentile_verified": false
     },
     {
@@ -63891,15 +63940,22 @@
         },
         {
           "date": "2026-12-29",
-          "close": 0.724,
-          "volume": 9870752.0,
+          "close": 0.725,
+          "volume": 9913497.0,
+          "volume_unit": "hands",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
+        },
+        {
+          "date": "2026-12-30",
+          "close": 0.723,
+          "volume": 8811241.0,
           "volume_unit": "hands",
           "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
         }
       ],
       "pe_percentile": null,
       "provider": "Tencent unofficial free API",
-      "last_data_date": "2026-12-29",
+      "last_data_date": "2026-12-30",
       "pe_percentile_verified": false
     },
     {
@@ -67652,14 +67708,21 @@
         {
           "date": "2026-12-29",
           "close": 0.89,
-          "volume": 5958292.0,
+          "volume": 6021788.0,
+          "volume_unit": "hands",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
+        },
+        {
+          "date": "2026-12-30",
+          "close": 0.869,
+          "volume": 5815599.0,
           "volume_unit": "hands",
           "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
         }
       ],
       "pe_percentile": null,
       "provider": "Tencent unofficial free API",
-      "last_data_date": "2026-12-29",
+      "last_data_date": "2026-12-30",
       "pe_percentile_verified": false
     },
     {
@@ -71412,14 +71475,21 @@
         {
           "date": "2026-12-29",
           "close": 1.207,
-          "volume": 882138.0,
+          "volume": 883290.0,
+          "volume_unit": "hands",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1.237,
+          "volume": 807504.0,
           "volume_unit": "hands",
           "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
         }
       ],
       "pe_percentile": null,
       "provider": "Tencent unofficial free API",
-      "last_data_date": "2026-12-29",
+      "last_data_date": "2026-12-30",
       "pe_percentile_verified": false
     },
     {
@@ -75172,15 +75242,22 @@
         },
         {
           "date": "2026-12-29",
-          "close": 0.381,
-          "volume": 6104948.0,
+          "close": 0.38,
+          "volume": 6142042.0,
+          "volume_unit": "hands",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
+        },
+        {
+          "date": "2026-12-30",
+          "close": 0.385,
+          "volume": 7437978.0,
           "volume_unit": "hands",
           "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
         }
       ],
       "pe_percentile": null,
       "provider": "Tencent unofficial free API",
-      "last_data_date": "2026-12-29",
+      "last_data_date": "2026-12-30",
       "pe_percentile_verified": false
     },
     {
@@ -78933,15 +79010,22 @@
         },
         {
           "date": "2026-12-29",
-          "close": 1.288,
-          "volume": 49366149.0,
+          "close": 1.289,
+          "volume": 49750020.0,
+          "volume_unit": "hands",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1.292,
+          "volume": 45749556.0,
           "volume_unit": "hands",
           "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
         }
       ],
       "pe_percentile": null,
       "provider": "Tencent unofficial free API",
-      "last_data_date": "2026-12-29",
+      "last_data_date": "2026-12-30",
       "pe_percentile_verified": false
     },
     {
@@ -89160,11 +89244,18 @@
           "turnover_unit": "source_units_unconfirmed",
           "pe_ttm": 79.41,
           "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
+        },
+        {
+          "date": "2026-12-29",
+          "close": 6086.82,
+          "turnover_unit": "source_units_unconfirmed",
+          "pe_ttm": 79.81,
+          "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
         }
       ],
       "provider": "CSI official",
-      "last_data_date": "2026-12-28",
-      "pe_percentile": 69.8,
+      "last_data_date": "2026-12-29",
+      "pe_percentile": 69.9,
       "pe_percentile_verified": false
     },
     {
@@ -99689,11 +99780,18 @@
           "turnover_unit": "source_units_unconfirmed",
           "pe_ttm": 42.0,
           "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1667.37,
+          "turnover_unit": "source_units_unconfirmed",
+          "pe_ttm": 42.33,
+          "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
         }
       ],
       "provider": "CSI official",
-      "last_data_date": "2026-12-28",
-      "pe_percentile": 73.6,
+      "last_data_date": "2026-12-29",
+      "pe_percentile": 74.4,
       "pe_percentile_verified": false
     },
     {
@@ -110218,11 +110316,18 @@
           "turnover_unit": "source_units_unconfirmed",
           "pe_ttm": 15.37,
           "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1913.03,
+          "turnover_unit": "source_units_unconfirmed",
+          "pe_ttm": 15.23,
+          "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
         }
       ],
       "provider": "CSI official",
-      "last_data_date": "2026-12-28",
-      "pe_percentile": 8.7,
+      "last_data_date": "2026-12-29",
+      "pe_percentile": 8.2,
       "pe_percentile_verified": false
     },
     {
@@ -120748,10 +120853,17 @@
           "turnover_unit": "source_units_unconfirmed",
           "pe_ttm": 20.95,
           "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
+        },
+        {
+          "date": "2026-12-29",
+          "close": 7626.46,
+          "turnover_unit": "source_units_unconfirmed",
+          "pe_ttm": 20.94,
+          "source_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf"
         }
       ],
       "provider": "CSI official",
-      "last_data_date": "2026-12-28",
+      "last_data_date": "2026-12-29",
       "pe_percentile": 3.0,
       "pe_percentile_verified": false
     }
@@ -120759,131 +120871,131 @@
   "status": [
     {
       "instrument_id": "csi300",
-      "checked_at": "2026-12-29T06:59:19.501470+00:00",
+      "checked_at": "2026-12-30T06:08:24.827747+00:00",
       "state": "ok",
       "new_or_updated_rows": 1,
-      "rows_total": 1501,
-      "last_data_date": "2026-12-28"
+      "rows_total": 1502,
+      "last_data_date": "2026-12-29"
     },
     {
       "instrument_id": "sse50",
-      "checked_at": "2026-12-29T06:59:20.534615+00:00",
+      "checked_at": "2026-12-30T06:08:26.590592+00:00",
       "state": "ok",
       "new_or_updated_rows": 1,
-      "rows_total": 1501,
-      "last_data_date": "2026-12-28"
+      "rows_total": 1502,
+      "last_data_date": "2026-12-29"
     },
     {
       "instrument_id": "csi500",
-      "checked_at": "2026-12-29T06:59:21.007437+00:00",
+      "checked_at": "2026-12-30T06:08:27.028584+00:00",
       "state": "ok",
       "new_or_updated_rows": 1,
-      "rows_total": 1501,
-      "last_data_date": "2026-12-28"
+      "rows_total": 1502,
+      "last_data_date": "2026-12-29"
     },
     {
       "instrument_id": "csi1000",
-      "checked_at": "2026-12-29T06:59:21.480703+00:00",
+      "checked_at": "2026-12-30T06:08:27.467483+00:00",
       "state": "ok",
       "new_or_updated_rows": 1,
-      "rows_total": 1501,
-      "last_data_date": "2026-12-28"
+      "rows_total": 1502,
+      "last_data_date": "2026-12-29"
     },
     {
       "instrument_id": "csi_all",
-      "checked_at": "2026-12-29T06:59:21.953463+00:00",
+      "checked_at": "2026-12-30T06:08:27.905531+00:00",
       "state": "ok",
       "new_or_updated_rows": 1,
-      "rows_total": 1500,
-      "last_data_date": "2026-12-28"
+      "rows_total": 1501,
+      "last_data_date": "2026-12-29"
     },
     {
       "instrument_id": "sector_semiconductor",
-      "checked_at": "2026-12-29T06:59:22.426397+00:00",
+      "checked_at": "2026-12-30T06:08:28.343400+00:00",
       "state": "ok",
       "new_or_updated_rows": 1,
-      "rows_total": 1501,
-      "last_data_date": "2026-12-28"
+      "rows_total": 1502,
+      "last_data_date": "2026-12-29"
     },
     {
       "instrument_id": "sector_robot",
-      "checked_at": "2026-12-29T06:59:22.899162+00:00",
+      "checked_at": "2026-12-30T06:08:29.231076+00:00",
       "state": "ok",
       "new_or_updated_rows": 1,
-      "rows_total": 1501,
-      "last_data_date": "2026-12-28"
+      "rows_total": 1502,
+      "last_data_date": "2026-12-29"
     },
     {
       "instrument_id": "sector_nev",
-      "checked_at": "2026-12-29T06:59:23.371632+00:00",
+      "checked_at": "2026-12-30T06:08:29.671762+00:00",
       "state": "ok",
       "new_or_updated_rows": 1,
-      "rows_total": 1501,
-      "last_data_date": "2026-12-28"
+      "rows_total": 1502,
+      "last_data_date": "2026-12-29"
     },
     {
       "instrument_id": "sector_health",
-      "checked_at": "2026-12-29T06:59:23.844847+00:00",
+      "checked_at": "2026-12-30T06:08:30.156049+00:00",
       "state": "ok",
       "new_or_updated_rows": 1,
-      "rows_total": 1501,
-      "last_data_date": "2026-12-28"
+      "rows_total": 1502,
+      "last_data_date": "2026-12-29"
     },
     {
       "instrument_id": "etf_300",
-      "checked_at": "2026-12-29T06:59:24.317736+00:00",
+      "checked_at": "2026-12-30T06:08:30.626540+00:00",
       "state": "ok",
       "new_or_updated_rows": 2,
-      "rows_total": 535,
-      "last_data_date": "2026-12-29"
+      "rows_total": 536,
+      "last_data_date": "2026-12-30"
     },
     {
       "instrument_id": "etf_500",
-      "checked_at": "2026-12-29T06:59:26.027850+00:00",
+      "checked_at": "2026-12-30T06:08:31.534811+00:00",
       "state": "ok",
       "new_or_updated_rows": 2,
-      "rows_total": 535,
-      "last_data_date": "2026-12-29"
+      "rows_total": 536,
+      "last_data_date": "2026-12-30"
     },
     {
       "instrument_id": "etf_chip",
-      "checked_at": "2026-12-29T06:59:26.477470+00:00",
+      "checked_at": "2026-12-30T06:08:31.946371+00:00",
       "state": "ok",
       "new_or_updated_rows": 2,
-      "rows_total": 535,
-      "last_data_date": "2026-12-29"
+      "rows_total": 536,
+      "last_data_date": "2026-12-30"
     },
     {
       "instrument_id": "etf_robot",
-      "checked_at": "2026-12-29T06:59:26.928216+00:00",
+      "checked_at": "2026-12-30T06:08:32.360113+00:00",
       "state": "ok",
       "new_or_updated_rows": 2,
-      "rows_total": 535,
-      "last_data_date": "2026-12-29"
+      "rows_total": 536,
+      "last_data_date": "2026-12-30"
     },
     {
       "instrument_id": "etf_nev",
-      "checked_at": "2026-12-29T06:59:27.379327+00:00",
+      "checked_at": "2026-12-30T06:08:32.776047+00:00",
       "state": "ok",
       "new_or_updated_rows": 2,
-      "rows_total": 535,
-      "last_data_date": "2026-12-29"
+      "rows_total": 536,
+      "last_data_date": "2026-12-30"
     },
     {
       "instrument_id": "etf_health",
-      "checked_at": "2026-12-29T06:59:27.828842+00:00",
+      "checked_at": "2026-12-30T06:08:33.191816+00:00",
       "state": "ok",
       "new_or_updated_rows": 2,
-      "rows_total": 535,
-      "last_data_date": "2026-12-29"
+      "rows_total": 536,
+      "last_data_date": "2026-12-30"
     },
     {
       "instrument_id": "etf_sci",
-      "checked_at": "2026-12-29T06:59:28.278640+00:00",
+      "checked_at": "2026-12-30T06:08:33.635323+00:00",
       "state": "ok",
       "new_or_updated_rows": 2,
-      "rows_total": 535,
-      "last_data_date": "2026-12-29"
+      "rows_total": 536,
+      "last_data_date": "2026-12-30"
     }
   ]
 }
